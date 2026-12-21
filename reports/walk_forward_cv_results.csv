@@ -1,0 +1,6 @@
+Model,RMSE_mean,RMSE_std,MAE_mean,R2_mean
+Extra Trees,0.564,0.318,0.369,0.831
+Hist Gradient Boosting,0.566,0.334,0.367,0.827
+Random Forest,0.566,0.325,0.371,0.828
+Ridge Regression,0.611,0.276,0.417,0.807
+RBF SVR,0.632,0.312,0.439,0.789

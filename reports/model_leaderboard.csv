@@ -1,0 +1,7 @@
+Model,RMSE,MAE,R2
+Extra Trees,0.594,0.355,0.805
+Random Forest,0.598,0.362,0.802
+Hist Gradient Boosting,0.598,0.376,0.802
+Ridge Regression,0.617,0.369,0.789
+RBF SVR,0.675,0.456,0.748
+Hourly mean baseline,1.127,0.856,0.297

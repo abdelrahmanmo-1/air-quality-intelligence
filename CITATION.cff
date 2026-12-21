@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the repository and the UCI Air Quality dataset."
+title: "Air Quality Intelligence Lab: The Virtual CO Sensor"
+authors:
+  - family-names: "Elsayed"
+    given-names: "Abdelrahman Mohamed"
+type: software
